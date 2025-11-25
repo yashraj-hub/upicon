@@ -1,0 +1,45 @@
+.social-links {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999;
+  animation: socialFadeIn 1.5s ease forwards; /* unique animation */
+}
+
+.social-icon {
+  opacity: 80%;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #df7c21;
+  border: 2px solid #df7c21;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  background: none;
+  border: 2px solid #44b09e;
+  color: #44b09e;
+}
+
+/* Unique keyframes for social links */
+@keyframes socialFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50%) translateX(50px); /* slide slightly from right */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+}

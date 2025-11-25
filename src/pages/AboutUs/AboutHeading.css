@@ -1,0 +1,94 @@
+/* ===== About Page Heading Styles ===== */
+.about-heading-wrapper {
+  width: 100%; /* wrapper takes full width of container */
+  text-align: left;
+  margin-bottom: 1.5rem; /* reduce spacing */
+  animation: aboutFadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.about-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Underline */
+.about-heading-underline {
+  width: 70px;
+  height: 3px;
+  background-color: #e68021;
+  margin: 6px 0 12px 0;
+  border-radius: 2px;
+}
+
+/* Subheading */
+.about-sec-subheading {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px 0; /* reduce spacing */
+  color: #232323;
+}
+
+/* Paragraph */
+.about-paragraph {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  text-align: justify;
+  width: 100%; /* full width of container */
+  max-width: none; /* remove previous 800px limit */
+  margin-bottom: 1.5rem; /* reduce spacing */
+}
+
+/* Optional Button */
+.about-btn {
+  padding: 8px 16px;
+  border: 2px solid #e68021;
+  border-radius: 20px;
+  background-color: #e68021;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+  background-color: transparent;
+  color: #e68021;
+}
+
+/* Animation */
+@keyframes aboutFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-sec-subheading {
+    font-size: 20px;
+  }
+  .about-paragraph {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+.about-sec-subheading {
+    font-size: 18px;
+  }
+  .about-paragraph {
+    font-size: 13px;
+  }
+}

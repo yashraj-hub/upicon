@@ -1,0 +1,170 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  background-size: cover;
+  background-repeat:repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+  margin-top: 5rem;
+  will-change: background-position; /* smoother rendering */
+  transition: background-position 0.1s ease-out;
+  opacity: 0;
+  animation: heroBgFadeIn 1s ease-out forwards;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 1.25rem;
+}
+
+.hero-line {
+  margin: 0.625rem 0;
+  line-height: 1.2;
+  opacity: 0;
+  animation: heroFadeInUnique 0.8s ease-out forwards;
+}
+
+.hero-line-0 {
+  font-size: 3.3rem;
+  font-weight: bold;
+  margin-top: 1.25rem;
+  animation-delay: 1s;
+}
+
+.hero-line-1 {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-top: 1.25rem;
+  animation-delay: 1.3s;
+}
+
+.hero-line-2 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-top: 1.25rem;
+  animation-delay: 1.6s;
+}
+
+.hero-line-3 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-top: 1.25rem;
+  animation-delay: 1.9s;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 1.25rem;
+  background: #df7c21;
+  color: white !important;
+  border: 0.125rem solid #df7c21;
+  text-decoration: none;
+  padding: 0.5625rem 1.5625rem;
+  border-radius: 1.25rem;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: heroFadeInUnique 0.8s ease-out forwards;
+  animation-delay: 2.2s;
+}
+
+.hero-btn:hover {
+  background-color: #44b09e;
+  border-color: #44b09e;
+}
+
+@media (max-width: 1024px) {
+  .hero-section {
+  height: 30vh;
+}
+  .hero-line-0 {
+    font-size: 2.5rem;
+  }
+  .hero-line-1 {
+    font-size: 1.5rem;
+  }
+  .hero-line-2 {
+    font-size: 1.25rem;
+  }
+  .hero-line-3 {
+    font-size: 0.875rem;
+  }
+  .hero-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 40vh;
+    background-repeat: repeat;
+  }
+  .hero-line-0 {
+    font-size: 1rem;
+    margin: 0px;
+  }
+  .hero-line-1 {
+    font-size: 0.8rem;
+    margin: 0px;
+    margin-top: 10px;
+
+  }
+  .hero-line-2 {
+   font-size: 1rem;
+    margin: 0px;
+    margin-top: 10px;
+
+  }
+  .hero-line-3 {
+    font-size: 0.6rem;
+    margin: 0px;
+    margin-top: 10px;
+
+  }
+  .hero-btn {
+    font-size: 0.8rem;
+    padding: 0.4375rem 1rem;
+  }
+}
+
+/* Animations */
+@keyframes heroFadeInUnique {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroBgFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+

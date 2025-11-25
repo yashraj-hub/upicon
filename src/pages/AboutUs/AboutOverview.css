@@ -1,0 +1,133 @@
+.about-section {
+  background-color: #f9f9f9;
+  padding: 50px 0;
+  font-family: "Inter", sans-serif;
+
+}
+
+.about-container {
+  width: 85%;
+  margin: 0 auto;
+  padding: 2rem;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+
+}
+
+.about-overview {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  border-bottom: 3px solid #e68021;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* ✅ Subheading Styles */
+.about-overview-subheading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0px;
+  color: #222;
+  line-height: 1.5;
+}
+
+.about-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* Layout Rows */
+.about-row {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.about-text {
+  flex: 2;
+}
+
+.about-image-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
+/* Fade In Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-overview-subheading {
+    font-size: 20px;
+  }
+
+  .about-paragraph {
+    font-size: 15px;
+  }
+  .about-container {
+  padding: 0rem;
+  box-shadow:none;
+
+}
+}
+
+@media (max-width: 768px) {
+  .about-row {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .about-text,
+  .about-image-container {
+    flex: none;
+    width: 100%;
+  }
+
+  .about-overview-subheading {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .about-paragraph {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .about-container {
+    width: 90%;
+    margin: 0 auto;
+    padding-bottom: 0px;
+  }
+  .about-section {
+    padding-bottom: 0px;
+  }
+}

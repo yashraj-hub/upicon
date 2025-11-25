@@ -1,0 +1,135 @@
+/* ===== Workforce Empowerment Section ===== */
+.empowerment-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 4rem;
+  padding-bottom: 0rem;
+}
+
+.empowerment-container {
+  width: 85%;
+  text-align: left;
+  color: #222;
+}
+
+/* ===== Heading ===== */
+.empowerment-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ===== Underline ===== */
+.empowerment-underline {
+  width: 90px;
+  height: 3px;
+  background-color: #eb770c;
+  margin-top: 0.5rem;
+}
+
+/* ===== Subheading ===== */
+.empowerment-subheading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 20px 0 0px 0;
+  color: #232323;
+}
+
+/* ===== Paragraphs ===== */
+.empowerment-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+
+/* ===== 50-50 Layout Section ===== */
+.fifty-fifty-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+.fifty-fifty-container {
+  width: 85%;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.fifty-fifty-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.fifty-fifty-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+}
+
+.fifty-fifty-image {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.fifty-fifty-image img {
+  width: auto;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== Fade-in Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .empowerment-container {
+    width: 90%;
+    padding: 0rem;
+  }
+
+  .empowerment-heading {
+    font-size: 20px;
+  }
+
+  .empowerment-subheading {
+    font-size: 20px;
+  }
+
+  .empowerment-text {
+    font-size: 0.95rem;
+  }
+
+  .fifty-fifty-container {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .fifty-fifty-image img {
+    width: 100%;
+    height: auto;
+  }
+}

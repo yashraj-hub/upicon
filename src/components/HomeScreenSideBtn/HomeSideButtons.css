@@ -1,0 +1,90 @@
+.my-side-buttons {
+  position: fixed;
+  top: 20%;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1000;
+  opacity: 0;
+  transition: all 0.3s ease; /* fade only */
+}
+
+/* Fade states */
+.my-side-buttons.my-fade-in {
+  opacity: 1;
+}
+
+.my-side-buttons.my-fade-out {
+  opacity: 0;
+}
+
+/* Button styles */
+.my-side-btn {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  padding: 2rem 0.8rem;
+border: none;
+  border-radius: 2rem 0px 0px 2rem;
+  color: white;
+  font-size: 1rem;
+  font-weight: 00;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button colors */
+.my-side-btn.my-e-learning {
+  background-color: #df7c21;
+}
+
+.my-side-btn.my-latest-news {
+  background-color: #44b09e;
+}
+
+.my-side-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+
+
+@media (max-width: 768px) {
+ .my-side-buttons {
+  position: fixed;
+  top:16%;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1000;
+  opacity: 0;
+  transition: all 0.3s ease; /* fade only */
+}
+
+.my-side-btn {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  padding: 1rem 0.8rem;
+  border: none;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 00;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+}
+@media (max-width: 480px) {
+ .my-side-btn {
+  padding: 1rem 0.4rem;
+    border-radius: 0.5rem 0px 0px 0.5rem;
+  color: white;
+  font-size: 10px;
+  font-weight: 00;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+ .my-side-buttons {
+  top:18%;
+}
+}

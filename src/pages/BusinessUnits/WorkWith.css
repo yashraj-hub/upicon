@@ -1,0 +1,210 @@
+.ww-parallax-section {
+  width: 100%;
+  padding: 2rem 0;
+  font-family: "Lato", sans-serif;
+  background-image: url("../../assets/business/bussinitbg1.png");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: #232323;
+}
+
+/* Overlay */
+.ww-parallax-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 1;
+}
+
+.ww-container {
+  width: 80%;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.ww-heading-wrapper {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.ww-heading {
+  font-size: 18px;
+  color: #44b09e;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ww-heading-underline {
+  width: 60px;
+  height: 4px;
+  background-color: #e68021;
+  margin: 6px 0 12px;
+  border-radius: 2px;
+}
+
+.ww-subheading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  color: #232323;
+}
+
+.ww-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 2rem;
+}
+
+/* Grid / Rows */
+.ww-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.ww-left,
+.ww-right {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+.ww-left img,
+.ww-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Accordion */
+.ww-accordion-container {
+  margin-top: 1rem;
+}
+
+.ww-accordion-card {
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  background-color: #ffffffcc;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
+  transition: all 0.3s;
+}
+
+/* Remove invert hover */
+.ww-accordion-card:hover {
+  filter: none;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+/* ACTIVE STATE */
+.ww-accordion-card.active .ww-accordion-header {
+  background: linear-gradient(
+    90deg,
+    rgb(206, 102, 5) 0%,
+    rgb(15, 159, 163) 100%
+  );
+  color: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.ww-accordion-card.active .ww-accordion-content {
+  background: #ededed !important;
+  color: #424242;
+}
+
+/* Accordion Header */
+.ww-accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  color: #3c3c3c;
+  transition: background 0.3s;
+}
+
+.ww-accordion-header:hover {
+  background-color: #f3f3f3;
+}
+
+.ww-arrow {
+  font-size:2px;
+  transition: transform 0.3s;
+}
+
+.ww-arrow.open {
+  transform: rotate(90deg);
+  color: #fff;
+}
+
+/* CONTENT LIGHT BACKGROUND */
+.ww-accordion-content {
+  padding: 0rem 1rem;
+  font-size: 16px;
+  color: black;
+  line-height: 1.6;
+  overflow: hidden;
+  border-radius: 0 0 8px 8px;
+  text-align: justify;
+  background: #fafafa;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ww-left,
+  .ww-right {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .ww-left img,
+  .ww-right img {
+    margin: 1rem 0;
+  }
+  .ww-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .ww-heading {
+    font-size: 24px;
+  }
+  .ww-subheading {
+    font-size: 18px;
+  }
+  .ww-paragraph {
+    font-size: 14px;
+  }
+  .ww-accordion-header {
+    font-size: 15px;
+  }
+  .ww-accordion-content {
+    font-size: 14px;
+  }
+  .ww-row {
+    flex-wrap: wrap;
+  }
+
+  .ww-container {
+    width: 90%;
+  }
+  .ww-heading {
+    font-size: 16px;
+    color: #44b09e;
+    font-weight: 700;
+    margin: 0;
+  }
+}

@@ -1,0 +1,178 @@
+.initiatives-container {
+  width: 85%;
+  margin: 3rem auto;
+  font-family: "Lato", sans-serif;
+}
+
+.initiatives-heading {
+  font-size: 22px;
+  font-weight: 600;
+  color: #44b09e;
+  border-bottom: 3px solid #e68021;
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+/* --- GRID LAYOUT --- */
+.initiatives-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  justify-content: center;
+}
+
+/* --- CARD STYLE --- */
+.initiative-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.initiative-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* --- IMAGE --- */
+.initiative-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* --- CONTENT --- */
+.initiative-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* pushes read more to bottom */
+  padding: 14px 16px 18px;
+}
+
+/* --- TITLE --- */
+.initiative-title {
+  color: #e68021;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 0px;
+}
+
+/* --- DESCRIPTION --- */
+.initiative-description {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: left;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+  min-height: 60px; /* equal card height consistency */
+}
+
+/* --- READ MORE LINK --- */
+.read-more-link {
+  align-self: flex-start;
+  padding: 5px 14px;
+  border: 1px solid #e68021;
+  color: #e68021;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.25s ease;
+}
+
+.read-more-link:hover {
+  background: #e68021;
+  color: #fff;
+}
+
+/* --- LOAD MORE BUTTON --- */
+.load-more-btn {
+  background: #44b09e;
+  color: #fff;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 2rem;
+}
+
+.load-more-btn:hover {
+  background: #e68021;
+}
+
+/* --- SPINNER --- */
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- LOADER --- */
+.initiatives-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+  color: #44b09e;
+}
+
+.loader {
+  border: 4px solid #ddd;
+  border-top: 4px solid #44b09e;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+.initiatives-loader p {
+  margin-top: 10px;
+  color: #333;
+}
+
+/* --- HIDE BACKEND MESSAGE --- */
+.initiatives-message {
+  display: none !important;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .initiative-img {
+    height: 160px;
+  }
+
+  .initiative-title {
+    font-size: 0.95rem;
+    min-height: auto;
+  }
+
+  .initiative-description {
+    font-size: 0.85rem;
+    min-height: 50px;
+  }
+
+  .read-more-link {
+    font-size: 0.75rem;
+    padding: 4px 12px;
+  }
+}

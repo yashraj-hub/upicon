@@ -1,0 +1,27 @@
+body {
+  margin: 0px;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  cursor: default;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+* {
+  font-family: "Lato", sans-serif;
+  
+}
+
+::selection {
+  background-color: #e68021; /* Change highlight color */
+  color: white; /* Text color inside selection */
+}
+
+/* For Firefox */
+::-moz-selection {
+  background-color: #e68021;
+  color: white;
+}

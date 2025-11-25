@@ -1,0 +1,185 @@
+.display-page {
+  width: 100%;
+  margin: 3rem auto;
+  font-family: "Lato", sans-serif;
+}
+
+.display-wrapper {
+  max-width: 85%;
+  margin: 0 auto;
+}
+
+/* 🖼 Image Section */
+.display-image-container {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+  margin-top: 15vh;
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px,
+    rgba(6, 24, 44, 0.65) 0px 4px 6px -1px,
+    rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+    
+}
+
+.display-image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  transition: transform 0.6s ease;
+}
+
+.display-image-container:hover .display-image {
+  transform: scale(1.03);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+/* 🏷 Title over image */
+.display-title {
+  position: absolute;
+  bottom: 35%;
+  left: 6%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  z-index: 2;
+  width: 90%;
+  line-height: 1.2;
+}
+
+/* 📄 Description Section */
+.display-description {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+  animation-delay: 0.2s;
+}
+
+.display-description p {
+  margin-bottom: 1rem;
+}
+
+/* ⏳ Loading or Error States */
+.display-loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 4rem;
+  color: #555;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 1030px) {
+  .display-image {
+    height: 380px;
+  }
+
+  .display-title {
+    font-size: 28px;
+    left: 6%;
+    /* bottom: 30%; */
+  }
+
+  .display-description {
+    font-size: 16px;
+  }
+  .display-image-container {
+    margin-top: 10vh;
+  }
+}
+
+@media (max-width: 600px) {
+  .display-page {
+    width: 95%;
+    margin: 2rem auto;
+  }
+
+  .display-image {
+    height: 260px;
+  }
+
+  .display-title {
+    font-size: 18px;
+    left: 6%;
+  }
+
+  .display-description {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .display-image-container {
+    margin-top: 15vh;
+  }
+  .display-wrapper {
+  max-width: 90%;
+  margin: 0 auto;
+}
+}
+
+/* ✨ Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ⏳ Modern Sphere Spinner Animation */
+.spinner {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 6px solid rgba(0, 0, 0, 0.1);
+  border-top-color: #eb770c; /* primary blue shade */
+  animation: spin 1s ease-in-out infinite;
+  margin: 0 auto 1rem auto;
+}
+
+/* 🌀 Spin Animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 🧭 Center the loading container nicely */
+.display-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  text-align: center;
+  font-size: 18px;
+  color: #444;
+  font-family: "Lato", sans-serif;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Smooth fade-in for loader */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

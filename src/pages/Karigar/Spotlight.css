@@ -1,0 +1,264 @@
+/* ===== Spotlight Section ===== */
+.spotlight-section {
+  position: relative;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding: 3rem 1rem;
+  background-image: url('./reserch.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+}
+
+.spotlight-content {
+  position: relative;
+  max-width: 1300px;
+  margin: 0 auto;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+/* ===== Title ===== */
+.spotlight-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #001b42;
+  margin-bottom: 2rem;
+  padding: 0 0.5rem;
+  box-sizing: border-box;
+}
+
+/* ===== Inner Layout ===== */
+.spotlight-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+  box-sizing: border-box;
+}
+
+/* ===== Left Column (Text) ===== */
+.spotlight-text {
+  flex: 1 1 60%;
+  color: #1a1a1a;
+  line-height: 1.7;
+  text-align: left;
+  min-width: 300px;
+  box-sizing: border-box;
+}
+
+.spotlight-subtitle {
+  color: #00a0b0;
+  font-weight: 600;
+  font-size: 18px;
+  display: inline-block;
+  border-bottom: 2px solid #ff8800;
+  margin-bottom: 0.7rem;
+}
+
+.spotlight-subheading {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #232323;
+  line-height: 1.3;
+}
+
+.spotlight-hindi {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+  width: 100%;
+  margin-bottom: 1.2rem;
+  padding-right: 0.5rem;
+  box-sizing: border-box;
+}
+
+.highlight-bold {
+  font-weight: 600;
+}
+
+.highlight-color {
+  font-weight: 600;
+  color: #ff8800;
+}
+
+/* ===== Right Column (Modern Card) ===== */
+.spotlight-card {
+  flex: 1 1 35%;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0, 27, 66, 0.15);
+  transition: all 0.3s ease;
+  min-width: 260px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.spotlight-card:hover {
+  /* transform: translateY(-6px); */
+  box-shadow: 0 12px 28px rgba(0, 27, 66, 0.25);
+}
+
+.spotlight-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 4px solid #ff8800;
+  transition: transform 0.4s ease;
+}
+
+
+.card-content {
+  padding: 1.4rem 1.5rem 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.card-content h4 {
+  font-size: 1.4rem;
+  color: #001b42;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+.card-content .location {
+  font-size: 0.95rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(90deg, #f0f8ff 0%, #e6f1ff 100%);
+  border-top: 1px solid #dceeff;
+}
+
+.card-footer .tag {
+  font-size: 0.9rem;
+  color: #004aad;
+  font-weight: 600;
+  background: #e6f0ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+.card-footer .tag:hover {
+  background: #004aad;
+  color: #fff;
+}
+
+/* ===== Bottom Paragraph ===== */
+.spotlight-bottom {
+  margin-top: 2rem;
+  color: #1a1a1a;
+  line-height: 1.7;
+  font-size: 1rem;
+  text-align: justify;
+  padding-right: 0.5rem;
+  box-sizing: border-box;
+}
+
+/* ===== Responsive Breakpoints ===== */
+@media (max-width: 1024px) {
+  .spotlight-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .spotlight-text,
+  .spotlight-card {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .spotlight-subheading {
+    font-size: 1.5rem;
+  }
+
+  .spotlight-card img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .spotlight-section {
+    padding: 2rem 0.8rem;
+  }
+
+  .spotlight-title {
+    font-size: 1.8rem;
+  }
+
+  .spotlight-subheading {
+    font-size: 1.25rem;
+  }
+
+  .spotlight-hindi {
+    font-size: 0.95rem;
+  }
+
+  .spotlight-card {
+    width: 100%;
+  }
+
+  .spotlight-card img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .spotlight-section {
+    padding: 1rem 1rem;
+  }
+
+  .spotlight-title {
+    font-size: 1.6rem;
+    margin: 0rem;
+  }
+
+  .spotlight-subtitle {
+    font-size: 1rem;
+    margin-bottom: 0;
+  }
+
+  .spotlight-subheading {
+    font-size: 1.1rem;
+  }
+
+  .spotlight-hindi,
+  .spotlight-bottom {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .spotlight-card {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  .spotlight-card img {
+    height: 220px;
+  }
+
+  .card-footer {
+    justify-content: center;
+  }
+}

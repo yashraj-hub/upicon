@@ -1,0 +1,138 @@
+/* --- Overlay --- */
+.dynamicpopup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* --- Popup Container (fade animation) --- */
+.dynamicpopup-container {
+  position: relative;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 650px;
+  width: 95%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  opacity: 0;
+  background-color: white;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dynamicpopup-container {
+    transition: opacity 300ms ease-in-out;
+  }
+}
+
+.dynamicpopup-overlay.fadein .dynamicpopup-container {
+  opacity: 1;
+}
+
+.dynamicpopup-overlay.fadeout .dynamicpopup-container {
+  opacity: 0;
+}
+
+/* --- Close Button --- */
+.dynamicpopup-close {
+  position: absolute;
+  top: 0px;
+  right: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.1s ease-in-out;
+  color: #333;
+}
+
+.dynamicpopup-close:hover {
+  color: rgb(225,69,26);
+}
+
+/* --- Image --- */
+.dynamicpopup-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* --- Button --- */
+.dynamicpopup-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #df7c21;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 6px;
+  transition: background 0.3s;
+  margin-top: 15px;
+  border:2px solid #df7c21;
+}
+
+.dynamicpopup-btn:hover {
+  background-color: white;
+  border:2px solid #df7c21;
+  color: #df7c21;
+
+}
+
+/* --- Responsive Design --- */
+
+/* Tablet screens (max-width: 768px) */
+@media (max-width: 768px) {
+  .dynamicpopup-container {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .dynamicpopup-close {
+    font-size: 26px;
+    top: 2px;
+    right: 8px;
+  }
+
+  .dynamicpopup-btn {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile screens (max-width: 480px) */
+@media (max-width: 480px) {
+  .dynamicpopup-container {
+    width: 90%;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .dynamicpopup-close {
+    font-size: 24px;
+    top: 0;
+    right: 6px;
+  }
+
+  .dynamicpopup-btn {
+    padding:10px 15px;
+    font-size: 14px;
+  }
+
+  .dynamicpopup-img {
+    border-radius: 6px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .dynamicpopup-container {
+    transition: none !important;
+  }
+}

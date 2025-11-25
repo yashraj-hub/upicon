@@ -1,0 +1,213 @@
+/* ===== Overlay ===== */
+.popmenu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/menubg.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.88);
+  z-index: 999999;
+  padding-top: 4rem;
+  overflow-y: auto;
+  animation: fadeInOverlay 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.popmenu-overlay.fade-out {
+  animation: fadeOutOverlay 0.28s ease forwards;
+}
+
+/* Animations */
+@keyframes fadeInOverlay { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeOutOverlay { from {opacity:1;} to {opacity:0;} }
+
+/* Container */
+.popmenu-inner {
+  width: 90%;
+  max-width: 1400px;
+}
+
+/* GRID */
+.popmenu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px; /* reduced spacing */
+  color: #fff;
+}
+
+/* HEADINGS */
+.popmenu-column h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+/* Remove bullets */
+.popmenu-column ul,
+.popmenu-column ul li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+}
+
+/* Item spacing */
+.popmenu-column ul li {
+  margin-bottom: 4px;
+  text-decoration: none;
+
+}
+
+.popmenu-column ul li a {
+  color: #eaeaea;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.25s ease;
+  text-decoration: none;
+
+}
+
+.popmenu-column ul li a:hover {
+  transform: scale(1.05);
+  font-weight: 600;
+  text-decoration: none;
+
+}
+
+/* Active */
+.popmenu-column ul li a.active-menu {
+  color: #3e3e3e;
+  font-weight:800;
+  font-size: 16px;
+  transform: scale(1.07);
+  text-decoration: none;
+
+}
+
+/* Knowledge Dropdown */
+.popup-dropdown-toggle {
+  cursor: pointer;
+  margin-bottom: 6px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.dropdown-list {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.dropdown-list.open {
+  max-height: 400px;
+  opacity: 1;
+}
+
+/* Close Button */
+.popmenu-close-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 1000000;
+  transition: all 0.2s ease;
+}
+
+.popmenu-close-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .popmenu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .popmenu-grid {
+    grid-template-columns: 1fr;
+  }
+  .popmenu-close-btn {
+    top: 16px;
+    right: 16px;
+  }
+}
+
+
+/* ===== Overlay ===== */
+.popmenu-overlay {
+  position: fixed;
+  top: 80px;           /* ADDED: start below navbar (desktop/tablet/mobile) */
+  left: 0;
+  width: 100%;
+  height: calc(100% - 80px);   /* ADDED: full height minus navbar */
+  background-image: url("../../assets/menubg.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.88);
+  z-index: 999999;
+  padding-top: 2rem;   /* reduced to match new layout */
+  overflow-y: auto;
+  animation: fadeInOverlay 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Close Button aligned with navbar gap */
+.popmenu-close-btn {
+  position: fixed;
+  top: 95px;        /* changed from 20px → sits below navbar */
+  right: 20px;
+  background:none;
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 1000000;
+  transition: transform 0.2s ease;
+}
+
+/* Mobile Bottom Padding Fix */
+@media (max-width: 480px) {
+  .popmenu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* ensures last links show properly */
+  .popmenu-inner {
+    padding-bottom: 4rem;
+  }
+
+  .popmenu-close-btn {
+    top: 90px;      /* adjusted for mobile nav height */
+    right: 16px;
+  }
+}

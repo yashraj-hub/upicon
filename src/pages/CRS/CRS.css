@@ -1,0 +1,96 @@
+.fifty-fifty {
+  display: flex;
+  align-items: flex-start; /* Align text to top */
+  gap: 2rem;
+  margin: 4rem 5%;
+  flex-wrap: wrap;
+  box-shadow: rgba(0, 0, 0, 0.103) 0px 1px 4px;
+  padding: 2rem;
+}
+
+.fifty-fifty.reverse {
+  flex-direction: row-reverse;
+}
+
+.fifty-fifty .text {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Start from top */
+}
+
+.fifty-fifty .text h2 {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.fifty-fifty .text h4 {
+  font-size: 30px;
+  font-weight: normal;
+  margin: 20px 0 0px 0;
+  color: #232323;
+}
+
+.fifty-fifty .text p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+.fifty-fifty .image {
+  flex: 1;
+  min-width: 300px;
+  height: auto;
+  display: flex;
+  align-items: flex-start; /* Align image to top */
+  justify-content: center;
+}
+
+.fifty-fifty .image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fifty-fifty {
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: none;
+    margin: 4rem 5%;
+  padding: 0rem;
+  }
+
+  .fifty-fifty.reverse {
+    flex-direction: column;
+  }
+
+  .fifty-fifty .text,
+  .fifty-fifty .image {
+    min-width: 100%;
+  }
+
+  .fifty-fifty .image img {
+    height: auto;
+  }
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

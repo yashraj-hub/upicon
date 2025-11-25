@@ -1,0 +1,159 @@
+/* ===== Banking Financial Page ===== */
+.banking-financial-section {
+  width: 100%;
+  background-color: white;
+  padding: 4rem 0;
+  padding-bottom: 0rem;
+  font-family: "Lato", sans-serif;
+}
+
+/* Container */
+.banking-financial-container {
+  width: 85%;
+  margin: 0 auto 4rem auto;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  padding: 2rem;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+/* Reverse layout */
+.banking-financial-container.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Left and Right sections */
+.bf-left, .bf-right {
+  flex: 1 1 50%;
+  max-width: 50%;
+}
+
+/* Right Image */
+.bf-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bf-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius:20px;
+  transition: all ease 0.3s;
+}
+
+.bf-right img:hover {
+  transform: scale(1.05);
+}
+
+/* Headings */
+.bf-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #44b09e;
+  margin: 0;
+  font-family: "Lato", sans-serif;
+}
+.bf-heading-underline {
+  width: 70px;
+  height: 3px;
+  background-color: #e68021;
+  margin: 6px 0 10px 0;
+  border-radius: 2px;
+}
+
+/* Subheading */
+.bf-subheading {
+   font-size: 24px;
+  font-weight: 600;
+  margin: 0px;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Paragraphs */
+.bf-paragraph {
+font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* Counter */
+.bf-counter {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.bf-counter h3 {
+  font-size: 1.8rem;
+  color: #e68021;
+  margin: 0;
+}
+.bf-counter p {
+  font-size: 1rem;
+  color: #313131;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ===== Responsive ===== */
+
+/* Medium Screens */
+@media (max-width: 1024px) {
+  .banking-financial-container {
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 0rem;
+  box-shadow:none;
+  }
+  .bf-left, .bf-right {
+    flex: 1 1 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+  .bf-right img {
+    margin-top: 1rem;
+    max-width: 80%;
+  }
+  
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .banking-financial-section {
+    padding: 2rem 1rem;
+  }
+  .bf-left {
+    width: 85%;
+  }
+  .bf-paragraph {
+    font-size: 14px;
+  }
+  .bf-right img {
+    max-width: 90%;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .banking-financial-section {
+    padding: 1.5rem 0rem;
+  }
+  .bf-left {
+    width: 90%;
+  }
+  .bf-paragraph {
+    font-size: 13px;
+  }
+  .bf-right img {
+    max-width: 100%;
+  }
+  .banking-financial-container {
+    width: 90%;
+  }
+}

@@ -1,0 +1,86 @@
+.retail-section {
+  display: flex;
+  width: 85%;
+  margin: 4rem auto;
+  min-height: 400px;
+  gap: 2rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  padding: 2rem;
+
+}
+
+.retail-section.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reverse layout */
+.retail-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Text styles */
+.retail-text {
+  flex: 1;
+  font-family: inherit;
+  color: inherit;
+}
+
+.retail-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.underline {
+  width: 90px;
+  height: 3px;
+  background-color: #eb770c;
+  margin-top: 0.5rem;
+}
+
+.retail-subheading {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #222;
+  margin-bottom: 0px;
+}
+
+.retail-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+.retail-image {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .retail-section {
+    width: 90%;
+    flex-direction: column;
+    padding: 0px;
+    box-shadow: none;
+  }
+
+  .retail-section.reverse {
+    flex-direction: column;
+  }
+
+  .retail-image {
+    min-height: 250px;
+  }
+}

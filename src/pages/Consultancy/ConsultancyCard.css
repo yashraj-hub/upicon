@@ -1,0 +1,118 @@
+.consultancy-cards-section {
+  padding: 0px 0 40px 0;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+
+.consultancy-cards-container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ===== Card ===== */
+.consultancy-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.4s ease;
+  padding: 25px;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.consultancy-card:hover {
+  background-color: #333;
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.consultancy-card:hover .card-title {
+  color: #e68021;
+}
+
+.consultancy-card:hover .card-desc {
+  color: #e4e4e4;
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.consultancy-card:hover .card-image {
+  transform: scale(1.03);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  text-align: left;
+  margin: 20px 0 0 0;
+}
+
+.card-desc {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+  text-align: justify;
+}
+
+/* ===== Fade-in Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .card-image {
+    height: 180px;
+  }
+}
+
+@media (max-width: 500px) {
+  .consultancy-cards-container {
+    width: 90%;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card-image {
+    height: 180px;
+  }
+
+  .card-title {
+    font-size: 16px;
+  }
+
+  .card-desc {
+    font-size: 14px;
+  }
+}

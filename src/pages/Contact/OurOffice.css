@@ -1,0 +1,161 @@
+/* Office Section */
+.our-office-section {
+  position: relative;
+  width: 100%;
+  background-image: url('../../assets/Contact/Map.438109b1c6d7e8c7104c.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  padding: 20px 0px;
+}
+
+/* Overlay with subtle gradient (fixed transparency) */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.899),
+    rgba(246, 246, 246, 0.866)
+  );
+  z-index: 1;
+}
+
+/* Office content container */
+.office-content {
+  position: relative;
+  width: 85%;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+/* Section heading */
+.office-heading {
+  text-align: center;
+  font-size: 2.75rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 3rem;
+  margin-top: 0px;
+}
+
+.office-heading span {
+  border-bottom: 4px solid #f57c00;
+  padding-bottom: 0px;
+}
+
+/* Container for office columns */
+.office-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.office-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Individual office item (glassmorphism card) */
+.office-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  position: relative;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Hover effect */
+.office-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Animate when visible */
+.office-item.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Office details */
+.office-details h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 0rem;
+  color: #fff;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.office-icon {
+  font-size: 1.3rem;
+  color: #f57c00;
+  transition: color 0.3s ease;
+}
+
+.office-item:hover .office-icon {
+  color: #ff9800;
+}
+
+.office-item:hover .office-details h3 {
+  color: #f57c00;
+}
+
+.office-details p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #eaeaea;
+  margin: 0rem;
+  transition: color 0.3s ease;
+  margin-top: 10px;
+}
+
+/* Phone number on new line */
+.office-details p span.phone {
+  display: block;
+  margin-top: 0.3rem;
+  font-weight: 500;
+  color: #ffd4aa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .office-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .office-heading {
+    font-size: 2.2rem;
+  }
+
+  .office-item {
+    padding: 15px 20px;
+  }
+
+  .office-details h3 {
+    font-size: 1.1rem;
+  }
+
+  .office-details p {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .office-content {
+    width: 90%;
+  }
+}

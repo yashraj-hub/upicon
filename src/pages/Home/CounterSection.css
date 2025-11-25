@@ -1,0 +1,212 @@
+/* src/components/CounterSection.css */
+
+/* Import Lato font */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+/* CSS Variables */
+:root {
+  --primary-color: #df7c21;
+  --secondary-color: #df7c21;
+  --background-light: #f9fafb;
+  --text-dark: #1f2937;
+  --text-medium: #4b5563;
+}
+
+/* ===== Stats Section ===== */
+.stats-section-no-box {
+  width: 100%;
+  padding: 3rem 0;
+  background-color: var(--background-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Lato', sans-serif;
+}
+
+.stats-container-no-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  width: 90%;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* ===== Individual Stat Item ===== */
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Fade-in Animation */
+@keyframes fadeInSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-item.fade-in {
+  animation: fadeInSlideUp 0.6s ease-out forwards;
+}
+
+.stat-item:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Icon Circle */
+.icon-container-small {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+  background-image: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  margin-bottom: 0.8rem;
+}
+
+/* Stat Number */
+.stat-number-small {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e68021;
+  margin-bottom: 0rem;
+}
+
+.stat-number-small span {
+  transition: color 0.3s ease;
+}
+
+/* Stat Label */
+.stat-label-small {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-medium);
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .stats-container-no-box {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-container-no-box {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    width: 95%;
+  }
+  .stat-number-small {
+    font-size: 1.1rem;
+  }
+  .stat-label-small {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-container-no-box {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+    width: 90%;
+  }
+  .icon-container-small {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+  .stat-number-small {
+    font-size: 1rem;
+  }
+  .stat-label-small {
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 480px) {
+
+  /* Force 2 items per row */
+  .stats-container-no-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.2rem;
+    width: 95%;
+  }
+
+  /* Center last item (5th one) on its own row */
+  .stats-container-no-box .stat-item:nth-child(5) {
+    grid-column: 1 / -1;      /* spans full width */
+    justify-self: center;     /* center it */
+  }
+
+  .icon-container-small {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .stat-number-small {
+    font-size: 1rem;
+  }
+
+  .stat-label-small {
+    font-size: 0.85rem;
+  }
+}
+/* ===== Mobile Layout (max-width: 480px) ===== */
+@media (max-width: 480px) {
+
+  .stats-container-no-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+    width: 95%;
+  }
+
+  /* 1st item — full width alone */
+  .stats-container-no-box .stat-item:nth-child(1) {
+    grid-column: 1 / -1;   /* full width */
+    justify-self: center;  /* center it */
+  }
+
+  /* 2nd & 3rd — normal (2 in row) */
+  .stats-container-no-box .stat-item:nth-child(2),
+  .stats-container-no-box .stat-item:nth-child(3) {
+    grid-column: span 1;
+  }
+
+  /* 4th & 5th — normal (2 in row) */
+  .stats-container-no-box .stat-item:nth-child(4),
+  .stats-container-no-box .stat-item:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .icon-container-small {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .stat-number-small {
+    font-size: 1rem;
+  }
+
+  .stat-label-small {
+    font-size: 0.85rem;
+  }
+}

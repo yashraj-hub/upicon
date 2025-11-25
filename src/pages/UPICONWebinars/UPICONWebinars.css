@@ -1,0 +1,122 @@
+/* Container */
+.webinars-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.webinars-content {
+  width: 85%;
+  margin: 3rem auto;
+  text-align: left;
+}
+
+/* Headings & paragraph */
+.webinar-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  border-bottom: 2px solid #e68021;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.webinar-subheading {
+  font-size: 24px;
+  color: #333;
+  margin: 0px;
+}
+
+.webinar-para {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* Cards */
+.webinar-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: flex-start;
+}
+
+.webinar-card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  flex: 1 1 calc(33% - 2rem);
+  max-width: 32%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+.webinar-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-heading {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 1rem 0;
+}
+
+.view-more-btn {
+  background-color: #e68021;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: auto;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  align-self: flex-start;
+}
+
+.view-more-btn:hover {
+  background-color: #44b09e;
+}
+
+/* New Fade-in animation */
+.webinar-fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.webinar-appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .webinar-card {
+    flex: 1 1 calc(48% - 2rem);
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 768px) {
+  .webinars-content {
+    width: 90%;
+  }
+
+  .webinar-cards {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .webinar-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

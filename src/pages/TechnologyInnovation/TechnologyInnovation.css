@@ -1,0 +1,85 @@
+/* ===== Hero + Section Styling for Technology & Innovation ===== */
+.tech-section {
+  display: flex;
+  width: 85%;
+  margin: 4rem auto;
+  min-height: 400px;
+  gap: 2rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 4px;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+.tech-fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tech-text {
+  flex: 1;
+  font-family: "Lato", sans-serif;
+  color: #333;
+}
+
+.tech-heading {
+    font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.tech-underline {
+  width: 90px;
+  height: 3px;
+  background-color: #eb770c;
+  margin-top: 0.5rem;
+}
+
+.tech-subheading {
+   font-size: 24px;
+  font-weight: 600;
+  margin: 20px 0 0px 0;
+  color: #232323;
+}
+
+.tech-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  text-align: justify;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.tech-image {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  transition: all ease 0.3s;
+}
+
+
+.tech-image:hover {
+  transform: scale(1.05);
+}
+
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .tech-section {
+    width: 90%;
+    flex-direction: column;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .tech-image {
+    min-height: 250px;
+  }
+}

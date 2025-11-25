@@ -1,0 +1,328 @@
+/* ==============================
+   Hero Section
+   ============================== */
+.cmyuva-hero {
+  width: 100%;
+  padding: 4rem 0 2rem 0;
+  background-color: #f9fafb;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.cmyuva-hero-container {
+  width: 85%;
+  margin: 0 auto;
+  text-align: left;
+  position: relative;
+}
+
+/* Headings and underline */
+.cmyuva-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cmyuva-underline {
+  width: 70px;
+  height: 3px;
+  background-color: #e68021;
+  margin: 6px 0 12px 0;
+  border-radius: 2px;
+}
+
+.cmyuva-subheading {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0px;
+  color: #232323;
+}
+
+.cmyuva-para {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #6b6b6b;
+  text-align: justify;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+/* WhatsApp Button */
+.cmyuva-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #25d366;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  position: absolute;
+  top: 0;
+  right: 0;
+  white-space: nowrap;
+}
+
+.cmyuva-whatsapp-btn:hover {
+  background-color: #17994b;
+  transition: all 0.3s ease-in-out;
+}
+
+.whatsapp-icon {
+  font-size: 1.5rem;
+}
+
+/* ==============================
+   Accordion Section
+   ============================== */
+.cmyuva-accordion {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+/* Accordion header with gradient */
+.accordion-header {
+  background: linear-gradient(
+    90deg,
+    rgba(222, 125, 35, 1) 0%,
+    rgba(63, 182, 186, 1) 100%
+  );
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.accordion-header h4 {
+  font-size: 1.2rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Register Button */
+.register-btn {
+  background: linear-gradient(
+    90deg,
+    rgba(235, 119, 12, 1) 0%,
+    rgba(29, 215, 222, 1) 100%
+  );
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+  animation: pulse 1.5s infinite;
+}
+
+.register-btn:hover {
+  background: none;
+  color: white;
+  border-color: white;
+}
+
+/* Pulse animation for "Live" effect */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Accordion content */
+.accordion-content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.6s ease, opacity 0.4s ease;
+  color: #333;
+}
+
+.accordion-content.open {
+  max-height: 2000px; /* large enough to fit content */
+  opacity: 1;
+}
+
+.accordion-grid {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* Left Side with vertical line */
+.accordion-left {
+  flex: 1;
+  text-align: left;
+  position: relative;
+  padding-right: 2rem;
+}
+
+.accordion-left ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+.accordion-left ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Right Side - Video */
+.accordion-right {
+  flex: 1;
+}
+
+.accordion-right iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* ==============================
+   Step-by-step Guide Styling
+   ============================== */
+.step-guide ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.step-guide ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.step-guide ul li.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Step numbers bold and orange */
+.step-guide ul li span.step-number {
+  font-weight: 700;
+  color: #e68021;
+  margin-right: 0.3rem;
+}
+
+/* Key words or links styling */
+.step-guide ul li a,
+.step-guide ul li strong {
+  color: #00a8a8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.step-guide p:last-child a,
+.step-guide p:last-child strong {
+  color: #00a8a8;
+  font-weight: 600;
+}
+
+/* ==============================
+   Fade-in on scroll
+   ============================== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==============================
+   Responsive
+   ============================== */
+@media (max-width: 1030px) {
+  .accordion-grid {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .accordion-left {
+    padding-right: 0;
+  }
+
+  .accordion-right iframe {
+    height: 250px;
+  }
+
+  .register-btn {
+    padding: 0.45rem 1rem;
+    font-size: 0.9rem;
+  }
+  .cmyuva-subheading {
+    padding-top: 20px;
+  }
+  
+  .cmyuva-whatsapp-btn {
+    font-size: 0.6rem;
+    padding: 6px 10px;
+  }
+  .whatsapp-icon {
+    font-size: 01rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .accordion-right iframe {
+    height: 200px;
+  }
+
+  .cmyuva-heading {
+    font-size: 16px;
+  }
+
+  .cmyuva-subheading {
+    font-size: 20px;
+    padding-top: 20px;
+  }
+
+  .cmyuva-para {
+    font-size: 14px;
+  }
+
+  .register-btn {
+    width: 25%;
+    font-size: 0.75rem;
+    text-align: center;
+  }
+
+  .cmyuva-whatsapp-btn {
+    font-size: 0.6rem;
+    padding: 6px 10px;
+  }
+  .whatsapp-icon {
+    font-size: 01rem;
+  }
+  .accordion-header h4 {
+    font-size: 1rem;
+  }
+  .cmyuva-hero-container {
+    width: 90%;
+  }
+}

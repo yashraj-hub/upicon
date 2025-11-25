@@ -1,0 +1,165 @@
+
+.pp-page {
+  background: var(--pp-bg);
+  padding: 32px 0px;
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--pp-text);
+}
+
+.pp-container {
+  width: 85%;
+  margin: 0 auto;
+  background: var(--pp-card);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(18, 23, 30, 0.06);
+  
+}
+
+.pp-title {
+  font-size: 28px;
+  margin: 0 0 6px 0;
+}
+
+.pp-last-updated {
+  color: var(--pp-muted);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.pp-section {
+  margin-top: 20px;
+}
+
+.pp-section h2 {
+  font-size: 18px;
+  margin: 0 0 8px 0;
+  color: var(--pp-accent);
+}
+
+.pp-section h3 {
+  font-size: 15px;
+  margin: 12px 0 6px 0;
+}
+
+.pp-section p,
+.pp-section ul,
+.pp-section address {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--pp-text);
+}
+
+.pp-section ul {
+  margin: 8px 0 0 20px;
+}
+
+.pp-contact address {
+  font-style: normal;
+  margin-top: 10px;
+}
+
+a {
+  color: var(--pp-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .pp-container {
+    padding: 18px;
+    border-radius: 8px;
+  }
+
+  .pp-title {
+    font-size: 22px;
+  }
+}
+.pp-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  background: #ffffff;
+}
+
+.pp-content {
+  width: 85%;
+  max-width: 1100px;
+  font-family: "Inter", sans-serif;
+  color: #2c2c2c;
+  line-height: 1.7;
+}
+
+.pp-heading {
+font-size: 24px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  border-bottom: 3px solid #e68021;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.pp-updated {
+  font-size: 14px;
+  color: #6d6d6d;
+  margin-bottom: 24px;
+}
+
+.pp-content h2 {
+  font-size: 24px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  border-bottom: 3px solid #e68021;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.pp-content h3 {
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.pp-content p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.pp-content ul {
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.pp-content li {
+  margin-bottom: 6px;
+}
+
+.pp-content a {
+  color: #0056d6;
+  text-decoration: none;
+}
+
+.pp-content a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .pp-content {
+    width: 92%;
+  }
+
+  .pp-heading {
+    font-size: 26px;
+  }
+
+  .pp-content h2 {
+    font-size: 20px;
+  }
+}

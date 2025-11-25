@@ -1,0 +1,84 @@
+.retail-accordion-section {
+  width: 100%;
+  padding: 3rem 0rem;
+}
+
+.retail-accordion-container-wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.retail-accordion-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.retail-accordion-left,
+.retail-accordion-right {
+  flex: 0 0 48%;
+}
+
+@media (max-width: 1024px) {
+  .retail-accordion-left,
+  .retail-accordion-right {
+    flex: 0 0 100%;
+  }
+}
+
+/* Accordion Card (keep your original design) */
+.retail-accordion-card {
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  transition: all 0.3s;
+}
+
+.retail-accordion-card:hover {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.retail-accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+  background-color: white;
+  transition: background 0.3s, color 0.3s;
+}
+
+.retail-accordion-card.active .retail-accordion-header {
+  background: linear-gradient(
+    90deg,
+    rgb(206, 102, 5) 0%,
+    rgb(15, 159, 163) 100%
+  );
+  color:#fff;
+}
+
+.retail-accordion-content {
+  padding: 0rem 1rem;
+  font-size: 16px;
+  color: #333;
+  background-color: #ebebeb;
+  line-height: 1.6;
+  overflow: hidden;
+  border-radius: 0 0 8px 8px;
+  text-align: justify;
+}
+
+.retail-arrow {
+  font-size: 18px;
+  transition: transform 0.3s;
+}
+
+.retail-arrow.open {
+  transform: rotate(90deg);
+}
+

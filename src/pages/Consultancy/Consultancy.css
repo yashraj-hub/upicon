@@ -1,0 +1,117 @@
+.consultancy-section {
+  background-color: #ffffff;
+  padding: 40px 0;
+  font-family: "Inter", sans-serif;
+}
+
+.consultancy-container {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 2rem;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+/* ===== Left Text Styles ===== */
+.consultancy-text {
+  flex: 1;
+}
+
+.consultancy-heading {
+  font-size: 18px;
+  font-family: "Lato", sans-serif;
+  color: #44b09e;
+  font-weight: 600;
+  border-bottom: 2px solid #e68021;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.consultancy-subheading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  margin:0px;
+}
+
+.consultancy-paragraph {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* ===== Right Image ===== */
+.consultancy-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.consultancy-image {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+/* ===== Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .consultancy-subheading {
+    font-size: 24px;
+  }
+
+  .consultancy-paragraph {
+    font-size: 15px;
+  }
+  .consultancy-container {
+  padding: 0rem;
+  box-shadow:none;
+}
+
+}
+
+@media (max-width: 768px) {
+  .consultancy-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .consultancy-text,
+  .consultancy-image-container {
+    width: 100%;
+  }
+
+  .consultancy-subheading {
+    font-size: 20px;
+  }
+
+  .consultancy-paragraph {
+    font-size: 14px;
+  }
+
+  .consultancy-container {
+    width: 90%;
+  }
+}

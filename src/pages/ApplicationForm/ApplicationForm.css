@@ -1,0 +1,277 @@
+/* ==============================
+   Wrapper
+   ============================== */
+.appform-wrapper {
+  width: 85%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  font-family: "Inter", "Lato", Arial, sans-serif;
+  color: #1f2937;
+}
+
+.appform-grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ==============================
+   Job Card
+   ============================== */
+.job-details-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px,
+    rgba(27, 31, 35, 0.055) 0px 0px 0px 1px;
+}
+
+.job-card-top img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.job-card-body {
+  padding: 1rem;
+}
+
+.job-card-body h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.job-card-body p {
+  margin: 0.35rem 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.job-actions {
+  padding: 1rem;
+  text-align: center;
+}
+
+.back-btn {
+  color: #2b6a5a;
+  text-decoration: none;
+  border: 1px solid rgba(68, 176, 158, 0.15);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: rgba(68, 176, 158, 0.1);
+}
+
+/* ==============================
+   Application Form Card
+   ============================== */
+.application-form-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.6rem 1.2rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px,
+    rgba(27, 31, 35, 0.099) 0px 0px 0px 1px;
+}
+
+.form-heading {
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #464646;
+  position: relative;
+  padding-bottom: 0.6rem;
+  margin-bottom: 20px;
+}
+
+.form-heading::after {
+  content: "";
+  width: 120px;
+  height: 2px;
+  background: #e6600f;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  border-radius: 1px;
+}
+
+/* ==============================
+   Form Inputs
+   ============================== */
+.apply-form .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.apply-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: #6b6b6b;
+  font-weight: 500;
+}
+
+.apply-form input,
+.apply-form textarea {
+  margin-top: 0.45rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.apply-form input:focus,
+.apply-form textarea:focus {
+  border-color: #44b09e;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(68, 176, 158, 0.15);
+}
+
+.apply-form input::placeholder,
+.apply-form textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* ==============================
+   Custom File Upload
+   ============================== */
+
+/* Hide default file input */
+.file-input input {
+  display: none;
+}
+
+/* Custom button wrapper */
+.custom-upload-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #e8f4f4;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #c4e7e7;
+  font-weight: 500;
+  padding: 10px 16px;
+  margin-top: 10px;
+  transition: 0.2s ease;
+}
+
+/* Icon styling */
+.custom-upload-btn .file-icon {
+  font-size: 20px;
+  color: #309483;
+  transition: 0.2s ease;
+}
+
+/* Hide icon when file selected */
+.custom-upload-btn.file-selected .file-icon {
+  display: none;
+}
+
+/* Selected state */
+.custom-upload-btn.file-selected {
+  background: #fff;
+  color: #2b6a5a;
+  border-color: #2b6a5a;
+}
+
+/* ==============================
+   Submit Button
+   ============================== */
+.form-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.submit-btn {
+  background: linear-gradient(90deg, #e6600f, #44b09e);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.submit-btn:hover {
+  box-shadow: 0 8px 18px rgba(68, 176, 158, 0.25);
+}
+
+/* ==============================
+   Notification
+   ============================== */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #44b09e;
+  color: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  animation: fadeInOut 2.5s forwards;
+  z-index: 9999;
+}
+
+.notification.error {
+  background: #ef4444;
+}
+
+.notification.warning {
+  background-color: #ff4d4d;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* ==============================
+   Responsive
+   ============================== */
+@media (max-width: 980px) {
+  .appform-grid {
+    grid-template-columns: 1fr;
+  }
+  .job-details-card {
+    order: 2;
+    margin-top: 2rem;
+  }
+  .application-form-card {
+    order: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .apply-form .row {
+    grid-template-columns: 1fr;
+  }
+  .appform-wrapper {
+    width: 90%;
+  }
+  .job-card-top img {
+    height: 200px;
+  }
+}
